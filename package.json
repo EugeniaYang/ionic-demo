@@ -13,9 +13,12 @@
   },
   "dependencies": {
     "@capacitor/app": "7.1.0",
+    "@capacitor/clipboard": "^7.0.2",
     "@capacitor/core": "7.4.4",
+    "@capacitor/device": "^7.0.2",
     "@capacitor/haptics": "7.0.2",
     "@capacitor/keyboard": "7.0.3",
+    "@capacitor/share": "^7.0.2",
     "@capacitor/status-bar": "7.0.3",
     "@ionic/react": "^8.5.0",
     "@ionic/react-router": "^8.5.0",
